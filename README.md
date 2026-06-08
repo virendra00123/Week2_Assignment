@@ -53,7 +53,7 @@ jupyter notebook week2_Rohit_Kumar.ipynb
 
 ## 👨‍💻 Author
 
-**Rohit Kumar Dhakad**
+**Virendra sharma**
 
 ## ⭐ Acknowledgment
 
